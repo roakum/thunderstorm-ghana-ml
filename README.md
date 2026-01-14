@@ -20,11 +20,10 @@ This repository provides the core modeling, interpretability, and diagnostic cod
 
 5. Q–Q plots
 
-These scripts correspond to analyses and figures reported in the manuscript.
 
 **Data**
 
-Raw observational are not included due to data sharing restrictions.
+Raw observational data are not included due to data sharing restrictions.
 Scripts assume preprocessed inputs consistent with the Methods section of the paper.
 
 **Reproducibility**
