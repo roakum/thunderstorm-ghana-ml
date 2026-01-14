@@ -3,11 +3,12 @@ Thunderstorm Variability over Ghana – ML Analysis
 
 Python scripts supporting the manuscript:
 
-“Drivers of Thunderstorm Variability over Ghana: A Machine Learning Approach with SHAP and Partial Dependence Analysis.”
+**“Thunderstorm Drivers and Trends in Ghana, West Africa: An Interpretable Machine
+Learning Study”**
 
 This repository provides the core modeling, interpretability, and diagnostic codes used in the study.
 
-Repository Contents
+**Repository Contents**
 
 1. LightGBM Model
 
@@ -40,3 +41,8 @@ Author
 
 Robert Ayueboning Akum, PhD
 Climate Scientist
+
+
+**Citation**
+
+If you use this code, please cite the associated manuscript.
