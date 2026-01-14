@@ -37,9 +37,10 @@ Workflow follows the sequence described in the manuscript
 
 File paths and data loading sections may need adaptation by users.
 
-Author
+**Author**
 
 Robert Ayueboning Akum, PhD
+
 Climate Scientist
 
 
