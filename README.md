@@ -38,7 +38,7 @@ File paths and data loading sections may need adaptation by users.
 
 **Author**
 
-Robert Ayueboning Akum, PhD
+Robert A. Akum
 
 Climate Scientist
 
